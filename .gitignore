@@ -13,3 +13,4 @@ claude_vector_search.py
 claude_vector_main.py
 claude_vector_llm.py
 test_retrieval.py
+evaluation.py

@@ -1,5 +1,3 @@
-# Chunking Pattern: each ## heading starts a new chunk, and each chunk remembers its file name which begins with single #.
-
 from pathlib import Path  
 
 DOCS_DIR = Path(__file__).parent / "documents"  # documents folder contains data for project

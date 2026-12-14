@@ -4,3 +4,12 @@ TASK.md
 chunk_output.json
 _pycache_/
 *.pyc
+matat-rag/
+# Experimental implementations
+vector_search.py
+vector_main.py
+vector_llm.py
+claude_vector_search.py
+claude_vector_main.py
+claude_vector_llm.py
+test_retrieval.py

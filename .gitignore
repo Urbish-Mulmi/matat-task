@@ -1,0 +1,6 @@
+.env
+.venv
+TASK.md
+chunk_output.json
+_pycache_/
+*.pyc

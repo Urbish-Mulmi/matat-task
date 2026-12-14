@@ -1,5 +1,58 @@
 # Setup and Run
 
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Urbish-Mulmi/matat-task.git
+cd matat-task
+```
+
+### 2. Create and activate a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+For Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file in the project root and add your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_api_key
+```
+
+### 5. Run the application
+
+```bash
+uvicorn main:app --reload
+```
+
+By default, Uvicorn starts the application at `http://127.0.0.1:8000`.
+
+### 6. Access the API
+
+Send a **POST request** to `http://127.0.0.1:8000/ask` using Bruno or Postman.
+
+**Request body (JSON):**
+
+```json
+{
+  "question": "How much does standard delivery cost?"
+}
+```
+
 # Design
 
 ## 1. Chunking
@@ -176,5 +229,3 @@ This showed that relying on a single embedding model could limit retrieval cover
 
 - **In-memory embeddings:** Document embeddings are regenerated whenever the application starts. Persisting them would avoid repeated computation.
 - **Heading-dependent chunking:** The chunking strategy relies on consistent Markdown heading structures and may not work as well with unstructured documents.
-
-# Time spent: Approximately 8 hours

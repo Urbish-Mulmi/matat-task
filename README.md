@@ -229,3 +229,6 @@ This showed that relying on a single embedding model could limit retrieval cover
 
 - **In-memory embeddings:** Document embeddings are regenerated whenever the application starts. Persisting them would avoid repeated computation.
 - **Heading-dependent chunking:** The chunking strategy relies on consistent Markdown heading structures and may not work as well with unstructured documents.
+
+# Time spent
+Approximately 8 hours
